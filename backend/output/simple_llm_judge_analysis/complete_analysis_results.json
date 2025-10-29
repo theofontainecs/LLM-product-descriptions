@@ -1,0 +1,157 @@
+{
+  "human_analysis": {
+    "total_reviews": 717,
+    "languages": [
+      "italian",
+      "spanish",
+      "korean",
+      "german",
+      "japanese"
+    ],
+    "language_counts": {
+      "spanish": 210,
+      "korean": 147,
+      "japanese": 147,
+      "italian": 144,
+      "german": 69
+    },
+    "quality_scores": {
+      "mean": 3.6596931659693164,
+      "std": 0.5428112377241278,
+      "min": "1",
+      "max": "4",
+      "distribution": {
+        "1": 1,
+        "2": 22,
+        "3": 197,
+        "4": 497
+      }
+    },
+    "by_language": {
+      "italian": {
+        "count": 144,
+        "quality_mean": 3.625,
+        "quality_std": 0.6015713689065595,
+        "quality_distribution": {
+          "2": 9,
+          "3": 36,
+          "4": 99
+        }
+      },
+      "spanish": {
+        "count": 210,
+        "quality_mean": 4.0,
+        "quality_std": 0.0,
+        "quality_distribution": {
+          "4": 210
+        }
+      },
+      "korean": {
+        "count": 147,
+        "quality_mean": 3.4761904761904763,
+        "quality_std": 0.5011402523360257,
+        "quality_distribution": {
+          "3": 77,
+          "4": 70
+        }
+      },
+      "german": {
+        "count": 69,
+        "quality_mean": 3.550724637681159,
+        "quality_std": 0.6538625481582946,
+        "quality_distribution": {
+          "1": 1,
+          "2": 3,
+          "3": 22,
+          "4": 43
+        }
+      },
+      "japanese": {
+        "count": 147,
+        "quality_mean": 3.442176870748299,
+        "quality_std": 0.6207513311123963,
+        "quality_distribution": {
+          "2": 10,
+          "3": 62,
+          "4": 75
+        }
+      }
+    },
+    "translation_lengths": {
+      "mean": 104.06276150627615,
+      "std": 100.0649801151035,
+      "min": "12",
+      "max": "501"
+    },
+    "length_quality_correlation": {
+      "correlation": -0.027299343511845306,
+      "p_value": 0.4654811481686585
+    }
+  },
+  "simulated_comparisons": {
+    "noise_0.1": {
+      "exact_agreement": 1.0,
+      "within_1_point_agreement": 1.0,
+      "mean_absolute_error": 0.0,
+      "root_mean_square_error": 0.0,
+      "pearson_correlation": 1.0,
+      "pearson_p_value": 0.0,
+      "spearman_correlation": 1.0,
+      "spearman_p_value": 0.0,
+      "human_score_mean": 3.6596931659693164,
+      "human_score_std": 0.542432576193758,
+      "llm_score_mean": 3.6596931659693164,
+      "llm_score_std": 0.542432576193758,
+      "valid_comparisons": 717,
+      "total_rows": 717
+    },
+    "noise_0.3": {
+      "exact_agreement": 0.9400278940027894,
+      "within_1_point_agreement": 1.0,
+      "mean_absolute_error": 0.0599721059972106,
+      "root_mean_square_error": 0.24489202926434867,
+      "pearson_correlation": 0.9069348080450574,
+      "pearson_p_value": 1.1979680187714022e-270,
+      "spearman_correlation": 0.9062076007127406,
+      "spearman_p_value": 1.690652752818501e-269,
+      "human_score_mean": 3.6596931659693164,
+      "human_score_std": 0.542432576193758,
+      "llm_score_mean": 3.6304044630404464,
+      "llm_score_std": 0.5749988572006329,
+      "valid_comparisons": 717,
+      "total_rows": 717
+    },
+    "noise_0.5": {
+      "exact_agreement": 0.7838214783821479,
+      "within_1_point_agreement": 0.99581589958159,
+      "mean_absolute_error": 0.2203626220362622,
+      "root_mean_square_error": 0.47825811323288836,
+      "pearson_correlation": 0.7128773364714327,
+      "pearson_p_value": 2.7371414164528142e-112,
+      "spearman_correlation": 0.6759201301277715,
+      "spearman_p_value": 7.459223571139034e-97,
+      "human_score_mean": 3.6596931659693164,
+      "human_score_std": 0.542432576193758,
+      "llm_score_mean": 3.5453277545327753,
+      "llm_score_std": 0.6530444184901807,
+      "valid_comparisons": 717,
+      "total_rows": 717
+    },
+    "noise_0.8": {
+      "exact_agreement": 0.6610878661087866,
+      "within_1_point_agreement": 0.9665271966527197,
+      "mean_absolute_error": 0.3737796373779637,
+      "root_mean_square_error": 0.6680599109588933,
+      "pearson_correlation": 0.5988022489807119,
+      "pearson_p_value": 5.6696765979489755e-71,
+      "spearman_correlation": 0.5632118079288682,
+      "spearman_p_value": 3.0261141321632194e-61,
+      "human_score_mean": 3.6596931659693164,
+      "human_score_std": 0.542432576193758,
+      "llm_score_mean": 3.430962343096234,
+      "llm_score_std": 0.7778601660404661,
+      "valid_comparisons": 717,
+      "total_rows": 717
+    }
+  }
+}

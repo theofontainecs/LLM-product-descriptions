@@ -1,0 +1,145 @@
+# LLM_MODEL: "openrouter/google/gemini-2.0-flash-001"
+LLM_MODEL: "openai/gpt-4.1"
+
+TEMPERATURE: 0.1
+
+extract_translation_prompt: |
+  You are a linguistic assistant.  
+  I will provide you with:  
+  1. The source text (in English).  
+  2. The target text (in {target_language}).  
+  3. A word or phrase in English, taken from my glossary.  
+
+  **Your task**: locate the occurrence(s) of the word/phrase in the source text, then return the exact translation as it appears in the target text. (The goal is to build my glossary English -> {target_language}.)  
+
+  If the word/phrase appears multiple times with different translations, list all the variations (no rephrasing, just copy them exactly).  
+  If the word/phrase is not found in the target, simply reply: “not found”.  
+  If the term in the target is in plural form and the source is singular, return the translation in singular.
+
+  ---
+
+  **Usage example**:
+
+  **Source**:  
+  > The user clicked the Submit button and received an error message.  
+
+  **Target** (except from translation):  
+  > L’utilisateur a cliqué sur le bouton « Envoyer » et a reçu un message d’erreur.  
+
+  **Word/phrase**:  
+  > Submit button  
+
+  **Expected response**:  
+  > bouton « Envoyer »
+
+  ---
+
+  **Strictly follow** this response format:  
+  - If found: list translations, one per line (exactly as in the target).  
+  - If not found: “not found”.
+
+  ---
+
+  **Now, here are the inputs**:
+
+  Source: “{src}”  
+  Target: “{tgt}”  
+  Word/phrase: “{version}”
+
+verify_translation_prompt: |
+  You are a professional translator and your task is to verify the quality of translations.
+
+  Here are some examples of how to evaluate translations:
+
+  Example 1:
+  SOURCE TEXT (English): "Wool Ami de Coeur Cardigan"
+  TARGET TEXT (French): "Cardigan Ami de Coeur en Laine"
+  Response: "VALID"
+
+  Example 2:
+  SOURCE TEXT (English): "Buttoned Jacket"
+  TARGET TEXT (French): "Manteau Boutonné"
+  Response: "VALID"
+
+  Example 2:
+  SOURCE TEXT (English): "USED"
+  TARGET TEXT (French): "délavé"
+  Response: "VALID"
+
+  Example 3:
+  SOURCE TEXT (English): "Cotton Midi Skirt With Godets"
+  TARGET TEXT (French): "Jupe Midi Bleue A Godets En Coton"
+  Response: "Jupe Midi A Godets En Coton"
+
+  Example 4:
+  SOURCE TEXT (English): "Ami de Coeur Cardigan"
+  TARGET TEXT (French): "Cardigan Noir Ami de Coeur En Laine"
+  Response: "Cardigan Ami de Coeur"
+
+  Now, please verify this translation:
+
+  SOURCE TEXT (English): {source_text}
+  TARGET TEXT ({target_language}): {target_text}
+
+  Please verify if the translation is accurate and natural in {target_language}.
+  If the translation is correct, simply respond with "VALID".
+  If the translation needs improvement, provide a better translation without any explanation.
+  Your response should either be "VALID" or a suggested correction.
+
+  Remember:
+  - Accept stylistic variations if they convey the same meaning (e.g., "manteau"/"veste" for "jacket")
+  - Only correct translations that are factually wrong or misleading
+  - Remove colors and descriptions that are not present in the source text
+  - Ensure brand names remain unchanged
+  - Do not change a common name to another, a color name to another, or a material name to another 
+  - Do not modify valid translations just for minor stylistic preferences
+
+columns_mapping: 
+  FRENCH:
+    composition-en_US: "composition-fr_FR"
+    ecommerce_name-en_US-ecommerce: "ecommerce_name-fr_FR-ecommerce"
+    product_subtitle-en_US: "product_subtitle-fr_FR"
+    ecommerce_description-en_US-ecommerce: "ecommerce_description-fr_FR-ecommerce"
+    fit_sizing_ecomm-en_US-ecommerce: "fit_sizing_ecomm-fr_FR-ecommerce"
+    care_label_ecomm-en_US-ecommerce: "care_label_ecomm-fr_FR-ecommerce"
+    models_wears-en_US: "models_wears-fr_FR"
+  JAPANESE:
+    composition-en_US: "composition-ja_JP"
+    ecommerce_name-en_US-ecommerce: "ecommerce_name-ja_JP-ecommerce"
+    product_subtitle-en_US: "product_subtitle-ja_JP"
+    ecommerce_description-en_US-ecommerce: "ecommerce_description-ja_JP-ecommerce"
+    fit_sizing_ecomm-en_US-ecommerce: "fit_sizing_ecomm-ja_JP-ecommerce"
+    care_label_ecomm-en_US-ecommerce: "care_label_ecomm-ja_JP-ecommerce"
+    models_wears-en_US: "models_wears-ja_JP"
+  GERMAN:
+    composition-en_US: "composition-de_DE"
+    ecommerce_name-en_US-ecommerce: "ecommerce_name-de_DE-ecommerce"
+    product_subtitle-en_US: "product_subtitle-de_DE"
+    ecommerce_description-en_US-ecommerce: "ecommerce_description-de_DE-ecommerce"
+    fit_sizing_ecomm-en_US-ecommerce: "fit_sizing_ecomm-de_DE-ecommerce"
+    care_label_ecomm-en_US-ecommerce: "care_label_ecomm-de_DE-ecommerce"
+    models_wears-en_US: "models_wears-de_DE"
+  KOREAN:
+    composition-en_US: "composition-ko_KR"
+    ecommerce_name-en_US-ecommerce: "ecommerce_name-ko_KR-ecommerce"
+    product_subtitle-en_US: "product_subtitle-ko_KR"
+    ecommerce_description-en_US-ecommerce: "ecommerce_description-ko_KR-ecommerce"
+    fit_sizing_ecomm-en_US-ecommerce: "fit_sizing_ecomm-ko_KR-ecommerce"
+    care_label_ecomm-en_US-ecommerce: "care_label_ecomm-ko_KR-ecommerce"
+    models_wears-en_US: "models_wears-ko_KR"
+  SPANISH:
+    composition-en_US: "composition-es_ES"
+    ecommerce_name-en_US-ecommerce: "ecommerce_name-es_ES-ecommerce"
+    product_subtitle-en_US: "product_subtitle-es_ES"
+    ecommerce_description-en_US-ecommerce: "ecommerce_description-es_ES-ecommerce"
+    fit_sizing_ecomm-en_US-ecommerce: "fit_sizing_ecomm-es_ES-ecommerce"
+    care_label_ecomm-en_US-ecommerce: "care_label_ecomm-es_ES-ecommerce"
+    models_wears-en_US: "models_wears-es_ES"
+  ITALIAN:
+    composition-en_US: "composition-it_IT"
+    ecommerce_name-en_US-ecommerce: "ecommerce_name-it_IT-ecommerce"
+    product_subtitle-en_US: "product_subtitle-it_IT"
+    ecommerce_description-en_US-ecommerce: "ecommerce_description-it_IT-ecommerce"
+    fit_sizing_ecomm-en_US-ecommerce: "fit_sizing_ecomm-it_IT-ecommerce"
+    care_label_ecomm-en_US-ecommerce: "care_label_ecomm-it_IT-ecommerce"
+    models_wears-en_US: "models_wears-it_IT"

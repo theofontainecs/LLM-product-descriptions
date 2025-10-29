@@ -1,0 +1,70 @@
+2025-07-17 11:54:07,309 - INFO - Logging system initialized successfully
+2025-07-17 11:54:26,334 - INFO - Starting real LLM judge analysis with sample size: 10
+2025-07-17 11:54:26,335 - INFO - Loading human reviews from data/llm_judge_alignment
+2025-07-17 11:54:26,336 - INFO - Loading italian_feedback.xlsx
+2025-07-17 11:54:27,994 - INFO - Loading spanish_feedback.xlsx
+2025-07-17 11:54:28,005 - INFO - Loading korean_feedback.xlsx
+2025-07-17 11:54:28,013 - INFO - Loading german_feedback.xlsx
+2025-07-17 11:54:28,018 - INFO - Loading japanese_feedback.xlsx
+2025-07-17 11:54:28,027 - INFO - Using sample of 10 rows
+2025-07-17 11:54:28,028 - INFO - Loaded 10 total reviews
+2025-07-17 11:54:28,028 - INFO - Preparing data for LLM evaluation
+2025-07-17 11:54:28,029 - INFO - Prepared 10 rows for evaluation
+2025-07-17 11:54:28,029 - INFO - Starting LLM evaluations for 10 translations
+2025-07-17 11:54:28,032 - INFO - Initialized LiteLLM with OpenRouter using model openrouter/mistralai/mistral-small-3.2-24b-instruct:free
+2025-07-17 11:54:28,032 - INFO - OpenRouter base URL: https://openrouter.ai/api/v1
+2025-07-17 11:54:28,035 - INFO - Processing request 1/10
+2025-07-17 11:54:28,042 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:28,042 - INFO - Using language-specific model for italian: openai/gpt-4.1
+2025-07-17 11:54:30,026 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:32,384 - INFO - Processing request 2/10
+2025-07-17 11:54:32,384 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:32,384 - INFO - Using language-specific model for spanish: openai/gpt-4.1
+2025-07-17 11:54:32,840 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:34,525 - INFO - Processing request 3/10
+2025-07-17 11:54:34,525 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:34,526 - INFO - Using language-specific model for italian: openai/gpt-4.1
+2025-07-17 11:54:34,988 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:37,092 - INFO - Processing request 4/10
+2025-07-17 11:54:37,092 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:37,092 - INFO - Using language-specific model for japanese: openai/gpt-4.1
+2025-07-17 11:54:37,600 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:38,879 - INFO - Processing request 5/10
+2025-07-17 11:54:38,880 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:38,880 - INFO - Using language-specific model for german: openai/gpt-4.1
+2025-07-17 11:54:39,537 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:40,975 - INFO - Processing request 6/10
+2025-07-17 11:54:40,976 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:40,976 - INFO - Using language-specific model for german: openai/gpt-4.1
+2025-07-17 11:54:41,493 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:42,974 - INFO - Processing request 7/10
+2025-07-17 11:54:42,975 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:42,975 - INFO - Using language-specific model for italian: openai/gpt-4.1
+2025-07-17 11:54:43,456 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:45,378 - INFO - Processing request 8/10
+2025-07-17 11:54:45,378 - INFO - Initialized LiteLLM with OpenRouter using model openrouter/mistralai/mistral-small-3.2-24b-instruct:free
+2025-07-17 11:54:45,379 - INFO - OpenRouter base URL: https://openrouter.ai/api/v1
+2025-07-17 11:54:45,379 - INFO - Using language-specific model for korean: openrouter/anthropic/claude-sonnet-4
+2025-07-17 11:54:47,843 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:51,833 - INFO - Processing request 9/10
+2025-07-17 11:54:51,833 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:51,833 - INFO - Using language-specific model for italian: openai/gpt-4.1
+2025-07-17 11:54:55,039 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:57,075 - INFO - Processing request 10/10
+2025-07-17 11:54:57,076 - INFO - Initialized LiteLLM with OpenAI using model openai/gpt-4.1
+2025-07-17 11:54:57,076 - INFO - Using language-specific model for japanese: openai/gpt-4.1
+2025-07-17 11:54:57,569 - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-07-17 11:54:58,906 - INFO - LLM evaluations completed
+2025-07-17 11:54:58,906 - INFO - Parsing LLM responses
+2025-07-17 11:54:58,907 - WARNING - Could not parse score from: {"overall quality": "perfect", "feedback": "la traduzione è accurata, fluida e naturale. tutti i ter...
+2025-07-17 11:54:58,907 - WARNING - Could not parse score from: {"overall quality": "perfect", "feedback": "la traducción es precisa, fluida y natural. el uso de 'l...
+2025-07-17 11:54:58,907 - WARNING - Could not parse score from: {"overall quality": "perfect", "feedback": "the translation accurately and fluently renders the prod...
+2025-07-17 11:54:58,907 - WARNING - Could not parse score from: {"overall quality": "perfect", "feedback": "die übersetzung ist präzise, klar und entspricht den mar...
+2025-07-17 11:54:58,907 - WARNING - Could not parse score from: {"overall quality": "perfect", "feedback": "die übersetzung ist präzise, klar und entspricht den übl...
+2025-07-17 11:54:58,907 - WARNING - Could not parse score from: {"overall quality": "need checking", "feedback": "la traduzione è comprensibile e corretta dal punto...
+2025-07-17 11:54:58,907 - WARNING - Could not parse score from: {"overall quality": "perfect", "feedback": "la traduzione è accurata, fluida e naturale. tutte le is...
+2025-07-17 11:54:58,907 - INFO - Successfully parsed 3/10 LLM scores
+2025-07-17 11:54:58,907 - INFO - Calculating real alignment metrics
+2025-07-17 11:54:58,909 - INFO - Calculated metrics for 3 valid comparisons
+2025-07-17 11:54:59,008 - INFO - Real analysis report saved to output/real_llm_judge_alignment/real_alignment_report.md
+2025-07-17 11:54:59,009 - INFO - Real alignment analysis completed

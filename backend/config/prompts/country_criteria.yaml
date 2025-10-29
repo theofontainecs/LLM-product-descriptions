@@ -1,0 +1,47 @@
+japanese:
+- Use 'vouvoiement' form of address in translations
+- Inclusive writing will not be applied
+- Collection names will be kept in French (e.g. Ami de Coeur, Accordéon, Paris Paris,
+  Marcel, etc)
+- Avoid unnecessary use of the particle 'の' between compound nouns, especially in
+  product names or material + item constructions. Use direct noun modification instead,
+  e.g., コットンギャバジン カーゴパンツ instead of コットンギャバジンのカーゴパンツ.”
+- Explanation about stitch by Kanji character is more understandable than Katakana,
+  an example is ジャージーステッチ becoming 天竺編み
+- When translating a product name, the structure should always be the same [Material/Details]
+  → [Item] → [Color or Fit] for example ストライプ コットンショートパンツ ベージュ
+- When adding precision about the material, there is no need for the kanji make 製
+  in the sentence, for example コットンオックスフォード instead of コットンオックスフォード製
+- Pay extra attention to the choice of words and words order in order to have the
+  most natural and fluent Japanese translation
+korean:
+- Use 'vouvoiement' form of address in translations
+- Inclusive writing will not be applied
+- All collection names will be translated in Korean (e.g. Ami de Coeur, Accordéon,
+  Paris Paris, Marcel, etc)
+german:
+- Use 'vouvoiement' form of address in translations
+- Inclusive writing will not be applied
+- Collection names will be kept in French (e.g. Ami de Coeur, Accordéon)
+- 'Product names: Collection name + Piece (ex: Ami de Coeur Cardigan, Accordéon Clutch)'
+- Classic colors (red, blue, yellow, etc.) will be translated into German
+- Non-classic colors will remain in English
+- Keep sentence like Made in ... in English
+- 'Keep the mention: - FR after a product size S,XS ...'
+spanish:
+- Use 'vouvoiement' form of address in translations
+- Inclusive writing will not be applied
+- Collection names will be kept in French (e.g. Ami de Coeur, Accordéon, Paris Paris,
+  Marcel, etc)
+- Product names will be constructed the same way as in French
+- Keep sentence like 'Made in ...' in English
+italian:
+    - "Use 'vouvoiement' form of address in translations"
+    - "Inclusive writing will not be applied"
+    - "Collection names will be kept in French (e.g. Ami de Coeur, Accordéon, Paris Paris, Marcel, etc)"
+    - "Product names will be constructed the same way as in French"
+    - "Keep sentence like 'Made in ...' in English"
+    - To translate buttons on the front of the clothes, formulation sull’abbottonatura should be used, for example "buttons on front placket" should be translated as "sull’abbottonatura".
+    - When a clothe fits true to the size, it should be translated with something along the lines of "Vestibilità normal". For example, "Fits true to size" should be translated as "Vestibilità normale".
+    - When translating an article of clothing with a color and a material, the order should be [Details] = [Material] + [Color]. For example, "Blue Cotton Short Sleeve T-shirt" should be translated as "T-shirt a maniche corte in cotone blu".
+    - Pay extra attention to the choice of words and words order in order to have the most natural and fluent Italian translation

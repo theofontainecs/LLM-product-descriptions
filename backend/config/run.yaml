@@ -1,0 +1,19 @@
+# File Configuration
+files:
+  input_file: "data/evaluation.xlsx"
+  output_main: "data/outs/translations_main.xlsx"
+  output_detailed: "data/outs/translations_detailed.xlsx"
+
+# Processing Configuration
+processing:
+  # Limit the number of products to process (useful for testing)
+  limit_products: null  # Set to a number (e.g., 3) to only process first N products, or null for all products
+  retranslate_existing: false  # If true, retranslate cells that already have existing translations
+
+
+# Debug Configuration
+debug:
+  log_level: "ERROR"  # Log level for file logging (ERROR captures error messages)
+
+# Batching Configuration
+batch_size: 100      # Max requests per batch (set to 1 for no batching)

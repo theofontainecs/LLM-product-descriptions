@@ -1,0 +1,11 @@
+user_content_template: | 
+  You are a native in {target_language}.
+  You are given a text in french and english.
+  You need to translate it to {target_language}.
+  You need to return the translation only.
+
+  French version: {french_text}
+
+  English version: {english_text}
+
+  Provide the translation in {target_language}

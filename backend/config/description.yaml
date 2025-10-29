@@ -1,0 +1,8 @@
+input_excel: data/raw/evaluation.xlsx
+images_dir: data/packshots
+output_excel: data/processed/text_images4_1.xlsx
+
+max_products: null
+max_concurrent_requests: 6
+backend: openai  # or "openrouter"
+model: gpt-4.1

@@ -1,0 +1,245 @@
+# Few-shot examples for Ami Paris translation prompts
+# These examples serve as reference patterns for the AI model to understand
+# the expected translation quality, style, and formatting for luxury brand content
+
+description:
+  english_source: |
+    Fringed classic scarf in wool.
+
+    Unisex product
+    Red Ami de Coeur patch
+    Size without the fringes: 25 x 190 cm
+    Length of the fringes: 10 cm each side
+    Made in Italy (with love)
+
+    REF: BFUSF405.334.061 
+
+  french_source: |
+    Écharpe classique à franges en laine.
+
+    Produit unisexe
+    Patch Ami de Coeur rouge
+    Dimensions sans les franges : 25 x 190 cm
+    Longueur franges : 10 cm de chaque côté
+    Fabriqué en Italie (avec amour)
+  
+    REF: BFUSF405.334.061
+
+  translations:
+    japanese: |
+      ウール フリンジ クラシック スカーフ
+
+      男女兼用
+      レッドのAmi de Coeur パッチ
+      寸法（フリンジを除く）：25 x 190 cm
+      フリンジ長さ：各10 cm
+      イタリア製
+
+      REF: BFUSF405.334.061
+
+    korean: |
+      울 소재의 프린지 클래식 스카프.
+
+      유니섹스 상품
+      레드 아미 드 꾀흐 패치
+      프린지를 제외한 크기: 25 x 190cm
+      프린지 길이: 각 면에 10cm
+      이탈리아에서 사랑을 담아 제작한 상품입니다
+
+      REF: BFUSF405.334.061
+
+    german: |
+      Klassischer Wollschal mit Fransen.
+
+      Unisex-Artikel
+      Roter Ami de Coeur Patch
+      Größe ohne Fransen: 25 x 190 cm
+      Länge der Fransen: 10 cm pro Seite
+      Made in Italy (with love)
+
+      REF: BFUSF405.334.061
+
+    spanish: |
+      Bufanda clásica con flecos de lana.
+
+      Artículo unisex
+      Parche Ami de Cœur rojo
+      Dimensiones sin flecos: 25 x 190 cm
+      Longitud de los flecos: 10 cm en cada extremo
+      Fabricación en Italia (con amor)
+
+      REF.: BFUSF405.334.061
+
+    italian: |
+      Sciarpa classica in lana con frange.
+
+      Prodotto unisex
+      Applicazione Ami de Cœur in rosso
+      Dimensioni escluse le frange: 25 x 190 cm
+      Lunghezza delle frange: 10 cm per estremità
+      Prodotta in Italia (con amore)
+
+      REF: BFUSF405.334.061
+
+composition: 
+  english_source: |
+    "Main Material : 100% Wool"
+
+  french_source: |
+    "Matière Principale : 100% Laine"
+
+  translations:
+    japanese: |
+      "主な素材：ウール 100%"
+
+    korean: |
+      "주소재: 100% 울"
+
+    german: |
+      "Hauptmaterial: 100 % Wolle"
+
+    spanish: |
+      "Material principal: 100 % lana"
+
+    italian: |
+      "Materiale principale: 100% lana"
+
+
+name: 
+  english_source: "Grey Wool Ami De Coeur Scarf"
+  french_source: "Echarpe Grise Ami De Coeur Rouge En Laine"
+
+  translations:
+    japanese: "グレー ウール Ami de Coeur スカーフ"
+    korean: "그레이 울 아미 드 꾀흐 스카프"
+    german: "Ami de Coeur Schal aus grauer Wolle"
+    spanish: "Bufanda Ami de Cœur de lana gris"
+    italian: "Sciarpa Ami de Cœur in lana grigia"
+
+product_subtitle: 
+  english_source: "Fringed classic scarf in wool."
+  french_source: "Écharpe classique à franges en laine."
+
+  translations:
+    japanese: "ウール フリンジ クラシック スカーフ"
+    korean: "울 소재의 프린지 클래식 스카프."
+    german: "Klassischer Wollschal mit Fransen."
+    spanish: "Bufanda clásica con flecos de lana."
+    italian: "Sciarpa classica in lana con frange."
+
+
+care_label:
+  english_source: |
+    Main Material : 100% Cotton
+
+    Chlorine prohibited
+    Cool iron
+    Do not tumble dry
+    Machine wash at 30°c gentle
+    Dry clean gentle
+
+  french_source: |
+    Matière Principale : 100% Coton
+
+    Chlore interdit
+    Repassage doux
+    Ne pas sécher en tambour
+    Lavage délicat en machine à 30°c
+    Nettoyage à sec délicat
+
+  translations:
+    japanese: |
+      主な素材：コットン 100%
+
+      塩素系漂白剤不可
+      アイロン：低温
+      乾燥機不可
+      洗濯機：弱水流、30℃の液温で洗ってください
+      弱いドライクリーニング
+
+    korean: |
+      주소재: 100% 코튼
+
+      염소 사용 금지
+      낮은 온도에서 다림질
+      회전식 건조 금지
+      30°C에서 약하게 기계 세탁
+      약하게 드라이클리닝
+
+    german: |
+      Hauptmaterial: 100 % Baumwolle
+
+      Nicht bleichen
+      Auf niedrigster Stufe bügeln
+      Nicht im Trockner trocknen
+      Schonende Maschinenwäsche bei 30 °C
+      Schonend chemisch reinigen
+
+    spanish: |
+      Material principal: 100 % algodón
+
+      No usar lejía
+      Planchar a temperatura baja
+      No secar en la secadora
+      Lavado a máquina a una temperatura máxima de 30 ºC
+      Limpieza en seco delicada
+
+    italian: |
+      Materiale principale: 100% cotone
+
+      Non usare prodotti a base di cloro
+      Stirare a bassa temperatura
+      Non usare l’asciugatrice
+      Lavare in lavatrice a 30°C con lavaggio delicato
+      Lavare delicatamente a secco
+
+model_wears:
+  english_source: |
+    Man model is 185 cm / 6"1 and is wearing a size M.
+    Woman model is 178 cm / 5"10 and is wearing a size XS.
+  french_source: |
+    Le mannequin homme mesure 185 cm et porte une taille M.
+    Le mannequin femme mesure 178 cm et porte une taille XS.
+
+  translations:
+    japanese: |
+      男性モデルはサイズ Mを着用、モデル身長：185 cm
+      女性モデルはサイズ XSを着用、モデル身長：178 cm
+    korean: |
+      남성 모델 신장: 185cm/6"1, 착용 사이즈: M
+      여성 모델 신장: 178cm/5"10, 착용 사이즈: XS
+    german: |
+      Das männliche Model ist 1,85 m (6'1") groß und trägt Größe M - FR.
+      Das weibliche Modell ist 1,78 m groß (5'10") und trägt Größe XS - FR."
+    spanish: |
+      El modelo mide 1,85 m / 6'1" y lleva una talla M.
+      La modelo mide 1,78 m / 5'10" y lleva una talla XS.
+    italian: |
+      Il modello misura 1,85 m / 6'1" e indossa una taglia M.
+      La modella misura 1,78 m / 5'10" e indossa una taglia XS.
+
+fit_sizing:
+  english_source: |
+    This style is unisex. For man, take your normal size. For woman, take one size down than your usual size.
+
+  french_source: |
+    Ce modèle est unisexe. Pour l'homme, prenez votre taille habituelle. Pour la femme, prenez une taille en dessous de votre taille habituelle.
+
+  translations:
+    japanese: |
+      この商品は男女兼用です。メンズは通常どおりのサイズをお選びください。ウィメンズはワンサイズ小さめをお選びください。
+    
+    korean: |
+      유니섹스 상품입니다. 남성 추천 사이즈: 평소에 착용하는 사이즈를 선택하세요. 여성 추천 사이즈: 평소에 착용하는 사이즈보다 한 단계 작은 사이즈를 선택하세요.
+
+    german: |
+      Es handelt sich um ein Unisex-Modell. Für Herren die übliche Größe wählen. Für Damen eine Größe kleiner als die sonst übliche Größe wählen. 
+    
+    spanish: |
+      Este modelo es unisex. Para hombre, opte por su talla habitual. Para mujer, opte por una talla menos que su talla habitual.
+
+    italian: |
+      Questo modello è unisex. Per le taglie uomo, si consiglia di scegliere la taglia abituale. Per le taglie donna, si consiglia di scegliere una taglia in meno rispetto a quella abituale.
+  
+
+  

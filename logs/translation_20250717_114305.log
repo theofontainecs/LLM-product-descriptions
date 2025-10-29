@@ -1,0 +1,35 @@
+2025-07-17 11:43:05,508 - INFO - Logging system initialized successfully
+2025-07-17 11:43:05,508 - INFO - Starting complete simple analysis
+2025-07-17 11:43:05,508 - INFO - Loading human reviews from data/llm_judge_alignment
+2025-07-17 11:43:05,508 - INFO - Loading italian_feedback.xlsx
+2025-07-17 11:43:05,770 - INFO - Loading spanish_feedback.xlsx
+2025-07-17 11:43:05,782 - INFO - Loading korean_feedback.xlsx
+2025-07-17 11:43:05,790 - INFO - Loading german_feedback.xlsx
+2025-07-17 11:43:05,795 - INFO - Loading japanese_feedback.xlsx
+2025-07-17 11:43:05,803 - INFO - Loaded 717 total reviews from 5 files
+2025-07-17 11:43:05,804 - INFO - Analyzing human review patterns
+2025-07-17 11:43:06,459 - INFO - Human review analysis completed
+2025-07-17 11:43:06,459 - INFO - Testing with noise level: 0.1
+2025-07-17 11:43:06,459 - INFO - Simulating LLM judge scores with noise level: 0.1
+2025-07-17 11:43:06,459 - INFO - LLM judge score simulation completed
+2025-07-17 11:43:06,459 - INFO - Calculating agreement metrics
+2025-07-17 11:43:06,463 - INFO - Calculated agreement metrics for 717 valid comparisons
+2025-07-17 11:43:06,463 - INFO - Testing with noise level: 0.3
+2025-07-17 11:43:06,463 - INFO - Simulating LLM judge scores with noise level: 0.3
+2025-07-17 11:43:06,464 - INFO - LLM judge score simulation completed
+2025-07-17 11:43:06,464 - INFO - Calculating agreement metrics
+2025-07-17 11:43:06,465 - INFO - Calculated agreement metrics for 717 valid comparisons
+2025-07-17 11:43:06,706 - INFO - Generating simple visualizations
+2025-07-17 11:43:07,555 - INFO - Visualizations saved to output/simple_llm_judge_analysis/noise_0.3
+2025-07-17 11:43:07,555 - INFO - Testing with noise level: 0.5
+2025-07-17 11:43:07,555 - INFO - Simulating LLM judge scores with noise level: 0.5
+2025-07-17 11:43:07,555 - INFO - LLM judge score simulation completed
+2025-07-17 11:43:07,555 - INFO - Calculating agreement metrics
+2025-07-17 11:43:07,556 - INFO - Calculated agreement metrics for 717 valid comparisons
+2025-07-17 11:43:07,556 - INFO - Testing with noise level: 0.8
+2025-07-17 11:43:07,556 - INFO - Simulating LLM judge scores with noise level: 0.8
+2025-07-17 11:43:07,556 - INFO - LLM judge score simulation completed
+2025-07-17 11:43:07,556 - INFO - Calculating agreement metrics
+2025-07-17 11:43:07,557 - INFO - Calculated agreement metrics for 717 valid comparisons
+2025-07-17 11:43:07,559 - INFO - Summary report saved to output/simple_llm_judge_analysis/simple_analysis_report.md
+2025-07-17 11:43:07,559 - INFO - Complete analysis finished successfully

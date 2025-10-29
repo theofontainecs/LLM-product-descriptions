@@ -1,0 +1,120 @@
+# API Configuration
+api:
+  provider: "openai"  # Default provider
+
+  # Default model configurations (used when no language-specific model is defined)
+  # OpenRouter Configuration
+  openrouter:
+    model: "openrouter/mistralai/mistral-small-3.2-24b-instruct:free"
+    api_key_env_var: "OPENROUTER_API_KEY"  # Environment variable name for API key
+    base_url: "https://openrouter.ai/api/v1"
+    temperature: 0
+    max_tokens: 4000  # Disable reasoning for this model
+
+  openai:
+    model: "openai/gpt-4.1"  # OpenAI GPT-4.1 model
+    api_key_env_var: "OPENAI_API_KEY"  # Environment variable name for API key
+    base_url: "https://api.openai.com/v1"
+    temperature: 0
+    max_tokens: 4000
+
+  # Language-specific model configurations
+  # Override default models for specific target languages
+  language_models:
+    japanese:  # Target language: Japanese (jp)
+      provider: "openai"
+      model: "openai/gpt-4.1"
+      api_key_env_var: "OPENAI_API_KEY"
+      base_url: "https://api.openai.com/v1"
+      temperature: 0
+      max_tokens: 4000
+    
+    korean:  # Target language: Korean (kr)
+      provider: "openrouter"
+      model: "openrouter/anthropic/claude-sonnet-4"
+      api_key_env_var: "OPENROUTER_API_KEY"
+      base_url: "https://openrouter.ai/api/v1"
+      temperature: 0
+      max_tokens: 4000
+    
+    italian:  # Target language: Italian (it)
+      provider: "openai"
+      model: "openai/gpt-4.1"
+      api_key_env_var: "OPENAI_API_KEY"
+      base_url: "https://api.openai.com/v1"
+      temperature: 0
+      max_tokens: 4000
+    
+    spanish:  # Target language: Spanish (sp)
+      provider: "openai"
+      model: "openai/gpt-4.1"
+      api_key_env_var: "OPENAI_API_KEY"
+      base_url: "https://api.openai.com/v1"
+      temperature: 0
+      max_tokens: 4000
+    
+    german:  # Target language: German (de)
+      provider: "openai"
+      model: "openai/gpt-4.1"
+      api_key_env_var: "OPENAI_API_KEY"
+      base_url: "https://api.openai.com/v1"
+      temperature: 0
+      max_tokens: 4000
+
+
+llm_judge:
+  # Model configuration for LLM judge
+  model:
+    provider: "openai"  # Default provider for LLM judge
+    model: "openai/gpt-4.1"  # Default model for LLM judge
+    api_key_env_var: "OPENAI_API_KEY"  # Environment variable for API key
+    base_url: "https://api.openai.com/v1"  # Base URL for API requests
+    temperature: 0.3  # Temperature setting for LLM responses
+    max_tokens: 1000  # Maximum tokens for LLM responses
+  
+  # Batch processing configuration
+  batch_size: 30  # Reduced batch size for better stability and error handling
+  enable_judge: false  # LLM Judge metric (slow, semantic and stylistic evaluation)
+
+
+# Metrics Configuration
+metrics:
+  # Enable/disable specific metrics to control computation time and dependencies
+  enable_bleu: false    # BLEU metric (fast, standard)
+  enable_chrf: false    # CHRF++ metric (fast, character-based)
+  enable_bert_score: false  # BERTScore metric (moderate speed, semantic similarity)
+  
+  # Parallel processing configuration
+  max_workers:  8  # Number of worker processes for parallel metrics (0 = auto-detect)
+  
+# Retry Configuration
+# LiteLLM Configuration
+litellm:
+  verbose: false
+  logging_level: "ERROR"  # Reduce noise from LiteLLM logs
+  request_timeout: 180  # Further increased timeout for stability
+  max_retries: 3  # Internal LiteLLM retries
+  drop_params: true  # Drop unsupported parameters instead of failing
+  # Additional session management settings
+  session_timeout: 300  # Session timeout in seconds
+  connection_pool_maxsize: 10  # Maximum connection pool size
+
+# Retry Configuration
+retry:
+  max_retries: 5
+  retry_delay_base: 2  # Base delay in seconds
+  retry_delay_max: 20  # Maximum delay in seconds
+  rate_limit_delay: 0.5  # Delay between API calls to avoid throttling
+
+# Finetuned Model Configuration
+finetuned_model:
+  # Configuration for the finetuned Bloom model
+  base_model: "bigscience/bloomz-7b1-mt"  # Base model to load
+  adapter_path: "finetuning/fine_tuned_bloomz_r_16/checkpoint-49608"  # Path to the PEFT adapter
+  torch_dtype: "bfloat16"  # Torch data type (bfloat16, float16, float32)
+  device: "auto"  # Device to use ("auto", "cuda", "cpu")
+  max_new_tokens: 200  # Maximum tokens to generate
+  num_beams: 4  # Number of beams for beam search
+  
+  # Languages that should use the finetuned model
+  supported_languages: []

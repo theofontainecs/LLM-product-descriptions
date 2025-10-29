@@ -1,0 +1,70 @@
+# Column Configuration
+columns:
+  # Source columns (French and English content)
+  source_columns:
+    - "composition-fr_FR"
+    - "composition-en_US"
+    - "ecommerce_description-fr_FR-ecommerce"
+    - "ecommerce_description-en_US-ecommerce"
+    - "ecommerce_name-fr_FR-ecommerce"
+    - "ecommerce_name-en_US-ecommerce"
+    - "product_subtitle-fr_FR"
+    - "product_subtitle-en_US"
+    - "care_label_ecomm-fr_FR-ecommerce"
+    - "care_label_ecomm-en_US-ecommerce"
+    - "fit_sizing_ecomm-fr_FR-ecommerce"
+    - "fit_sizing_ecomm-en_US-ecommerce"
+    - "models_wears-fr_FR"
+    - "models_wears-en_US"
+  
+  # Target language columns and their corresponding language codes
+  target_languages:
+    # Composition translations
+    "composition-ja_JP": "japanese"
+    "composition-ko_KR": "korean"
+    "composition-de_DE": "german"
+    "composition-es_ES": "spanish"
+    "composition-it_IT": "italian"
+    
+    # Product descriptions
+    "ecommerce_description-ja_JP-ecommerce": "japanese"
+    "ecommerce_description-ko_KR-ecommerce": "korean"
+    "ecommerce_description-de_DE-ecommerce": "german"
+    "ecommerce_description-es_ES-ecommerce": "spanish"
+    "ecommerce_description-it_IT-ecommerce": "italian"
+
+    # Ecommerce names
+    "ecommerce_name-ja_JP-ecommerce": "japanese"
+    "ecommerce_name-ko_KR-ecommerce": "korean"
+    "ecommerce_name-de_DE-ecommerce": "german"
+    "ecommerce_name-es_ES-ecommerce": "spanish"
+    "ecommerce_name-it_IT-ecommerce": "italian"
+
+    # Product subtitles
+    "product_subtitle-ja_JP": "japanese"
+    "product_subtitle-ko_KR": "korean"
+    "product_subtitle-de_DE": "german"
+    "product_subtitle-es_ES": "spanish"
+    "product_subtitle-it_IT": "italian"
+    
+    # Care labels
+    "care_label_ecomm-ja_JP-ecommerce": "japanese"
+    "care_label_ecomm-ko_KR-ecommerce": "korean"
+    "care_label_ecomm-de_DE-ecommerce": "german"
+    "care_label_ecomm-es_ES-ecommerce": "spanish"
+    "care_label_ecomm-it_IT-ecommerce": "italian"
+    
+    # Fit and sizing
+    "fit_sizing_ecomm-ja_JP-ecommerce": "japanese"
+    "fit_sizing_ecomm-ko_KR-ecommerce": "korean"
+    "fit_sizing_ecomm-de_DE-ecommerce": "german"
+    "fit_sizing_ecomm-es_ES-ecommerce": "spanish"
+    "fit_sizing_ecomm-it_IT-ecommerce": "italian"
+    
+    # Model wears
+    "models_wears-ja_JP": "japanese"
+    "models_wears-ko_KR": "korean"
+    "models_wears-de_DE": "german"
+    "models_wears-es_ES": "spanish"
+    "models_wears-it_IT": "italian"
+

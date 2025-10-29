@@ -1,0 +1,18 @@
+{
+  "exact_agreement": 0.3333333333333333,
+  "within_1_point_agreement": 0.3333333333333333,
+  "mean_absolute_error": 1.6666666666666667,
+  "root_mean_square_error": 2.0816659994661326,
+  "human_score_mean": 3.3333333333333335,
+  "human_score_std": 0.4714045207910317,
+  "llm_score_mean": 1.6666666666666667,
+  "llm_score_std": 0.9428090415820634,
+  "valid_comparisons": 3,
+  "total_rows": 10,
+  "success_rate": 0.3,
+  "pearson_correlation": -0.5000000000000001,
+  "pearson_p_value": 0.6666666666666666,
+  "spearman_correlation": -0.5000000000000001,
+  "spearman_p_value": 0.6666666666666667,
+  "by_language": {}
+}

@@ -1,0 +1,2 @@
+2025-07-22 14:00:12,118 - INFO - Logging system initialized successfully
+2025-07-22 14:00:12,523 - INFO - HTTP Request: GET https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json "HTTP/1.1 200 OK"

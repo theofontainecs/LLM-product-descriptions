@@ -1,0 +1,35 @@
+services:
+  backend:
+    image: registry.amiddlewares.com/ami-backend:latest
+    container_name: ami-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - config_vol:/app/config
+      - data_vol:/app/data
+    env_file:
+      - .env
+    networks:
+      - ami-network
+    restart: unless-stopped
+
+  frontend:
+    image: registry.amiddlewares.com/ami-frontend:latest
+    container_name: ami-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    env_file:
+      - .env
+    networks:
+      - ami-network
+    restart: unless-stopped
+
+networks:
+  ami-network:
+    driver: bridge
+
+volumes:
+  config_vol:
+  data_vol:

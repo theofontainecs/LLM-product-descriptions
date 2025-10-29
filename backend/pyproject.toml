@@ -1,0 +1,110 @@
+[project]
+name = "backend"
+version = "0.0.1"
+description = "Translation and generation of product descriptions"
+authors = [
+  { name = "ParisDigitalLab" },
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+]
+
+dependencies = [
+    "deepl>=1.22.0",
+    "dotenv>=0.9.9",
+    "loguru",
+    "mistralai>=1.8.1",
+    "mkdocs",
+    "openai>=1.86.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.0",
+    "pip",
+    "pytest",
+    "python-dotenv",
+    "ruff",
+    "flake8>=7.0.0",
+    "flake8-docstrings>=1.7.0",
+    "flake8-import-order>=0.18.2",
+    "flake8-bugbear>=23.0.0",
+    "tqdm",
+    "typer",
+    # Translation quality metrics
+    "sacrebleu>=2.4.0",
+    "nltk>=3.8.1",
+    "torch>=2.0.0",
+    "tiktoken>=0.9.0",
+    "bert-score>=0.3.13",
+    "litellm>=1.72.4",
+    "uvicorn>=0.34.3",
+    "fastapi>=0.115.13",
+    "xlsxwriter>=3.2.3",
+    "aiohttp>=3.12.13",
+    "asyncio>=3.4.3",
+    "python-multipart>=0.0.20",
+    "python-jose>=3.5.0",
+    "pymupdf>=1.26.3",
+    "sentence-transformers>=3.0.0",
+    "langchain>=0.3.0",
+    "numpy>=1.24.0",
+    "chromadb>=1.0.15",
+    "python-jose>=3.5.0",
+    "pymupdf>=1.26.3",
+    "transformers>=4.53.2",
+    "peft>=0.16.0",
+    "bitsandbytes>=0.46.1",
+]
+
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+include = ["api*", "config*", "description*", "excel_handler*", "glossary*", "llm_calls*", "metrics*", "utils*"]
+exclude = ["outs*", "logs*", "data*", "models*"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+exclude = [
+    ".git",
+    "__pycache__",
+    "build",
+    "dist",
+    ".venv",
+    "venv",
+    ".tox",
+    ".eggs",
+    "*.egg",
+    ".pytest_cache",
+    "outs",
+    "logs",
+    "data",
+    "models",
+]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "UP",  # pyupgrade
+]
+ignore = [
+    "E501",  # line too long, handled by formatter
+    "B008",  # do not perform function calls in argument defaults
+    "C901",  # too complex
+]
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["F401"]
+"test_*.py" = ["D"]
+"**/tests/*.py" = ["D"]
+
+
+
